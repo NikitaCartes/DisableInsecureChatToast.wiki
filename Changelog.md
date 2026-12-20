@@ -1,45 +1,49 @@
-# Disable Insecure Chat Toast changelog
+---
+source: 33b3d4dbcffac4eaa6ee4212cae23939bec0c787
+---
+
+# Список изменений
 
 [Disable Insecure Chat Toast](Home)
 
 ## [1.2.3] - 2026-12-17
 
-### Added
+### Добавлено
 
-- Forge 1.20.1 support.
+- Поддержка Forge 1.20.1.
 
 ## [1.2.2] - 2026-12-11
 
-### Added
+### Добавлено
 
-- Minecraft 26.4 support.
+- Поддержка Minecraft 26.4.
 
-### Fixed
+### Исправлено
 
-- Compatibility with other mods that change the same toast code.
+- Совместимость с другими модами, которые меняют тот же код предупреждения.
 
 ## [1.2.1] - 2026-08-16
 
-### Added
+### Добавлено
 
-- Builds of the current version for Fabric 1.19.1 - 1.21.11 and NeoForge 1.21 - 1.21.11.
-- Minecraft 26.3 support.
+- Сборки текущей версии для Fabric 1.19.1 - 1.21.11 и NeoForge 1.21 - 1.21.11.
+- Поддержка Minecraft 26.3.
 
 ## [1.2.0] - 2026-07-04
 
-### Added
+### Добавлено
 
-- NeoForge support for Minecraft 26.1 and 26.2.
+- Поддержка NeoForge для Minecraft 26.1 и 26.2.
 
 ## [1.1.0] - 2022-07-27
 
-### Added
+### Добавлено
 
-- Minecraft 1.19.1 support, later extended to 1.19.2 - 1.20.4.
-- Minecraft 1.20.5 - 1.21.x (2024-05-05) and 26.1 - 26.2 (2026-04-19) support.
+- Поддержка Minecraft 1.19.1, позже расширенная до 1.19.2 - 1.20.4.
+- Поддержка Minecraft 1.20.5 - 1.21.x (2024-05-05) и 26.1 - 26.2 (2026-04-19).
 
 ## [1.0.0] - 2022-07-21
 
-### Added
+### Добавлено
 
-- First release for Fabric 1.19.1-rc2.
+- Первый выпуск для Fabric 1.19.1-rc2.
