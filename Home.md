@@ -1,5 +1,9 @@
 # Disable Insecure Chat Toast
 
+<!-- site-link -->
+This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartesWiki/Disable-Insecure-Chat-Toast/) with a Russian translation.
+<!-- /site-link -->
+
 Removes the warning toast that pops up when you join a server without enforced secure chat. Client-side only.
 
 ![Warning toast no more](https://raw.githubusercontent.com/NikitaCartes/DisableInsecureChatToast/master/Toast.png)
