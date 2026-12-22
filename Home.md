@@ -4,14 +4,14 @@
 This wiki is also on the [wiki site](https://nikitacartes.github.io/NikitaCartesWiki/Disable-Insecure-Chat-Toast/) with a Russian translation.
 <!-- /site-link -->
 
-Removes the warning toast that pops up when you join a server without enforced secure chat. Client-side only.
+Removes the warning toast that appears when a player joins a server without enforced secure chat. Client-side only.
 
-![Warning toast no more](https://raw.githubusercontent.com/NikitaCartes/DisableInsecureChatToast/master/Toast.png)
+![No more warning toast](https://raw.githubusercontent.com/NikitaCartes/DisableInsecureChatToast/master/Toast.png)
 
 ## Settings
 
-None. The mod cancels the toast unconditionally — install it and the warning
-never shows. There is no config file and nothing to toggle.
+None. The mod cancels the toast unconditionally. After installation, the warning
+never appears. There is no config file and nothing to toggle.
 
 ## Supported versions
 
